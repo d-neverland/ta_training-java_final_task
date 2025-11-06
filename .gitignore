@@ -1,24 +1,71 @@
-# Compiled class file
+# Compiled class files
 *.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
-*.jar
 *.war
-*.nar
 *.ear
+*.jar
+*.nar
 *.zip
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Maven target folder
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code (if used)
+.vscode/
+
+# Logs and reports
+*.log
+logs/
+report/
+reports/
+allure-results/
+allure-report/
+cucumber-reports/
+test-output/
+
+# Temporary or OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# Environment / credentials
+.env
+*.env
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.keystore
+*.jks
+
+# Java specific metadata
+*.class
 hs_err_pid*
-replay_pid*
+
+# Project-specific artifacts
+*.db
+*.csv
+*.json
+*.xml
+*.xlsx
+*.pdf
+
+# Cucumber cache files
+cucumber.json
+rerun.txt
+
+# IDEA generated libraries
+.idea/libraries/
+
+# Test screenshots
+screenshots/
+screens/
