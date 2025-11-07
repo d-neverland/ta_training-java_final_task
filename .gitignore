@@ -1,13 +1,3 @@
-# Compiled class files
-*.class
-*.war
-*.ear
-*.jar
-*.nar
-*.zip
-*.tar.gz
-*.rar
-
 # Maven target folder
 target/
 
@@ -15,57 +5,3 @@ target/
 .idea/
 *.iml
 out/
-
-# VS Code (if used)
-.vscode/
-
-# Logs and reports
-*.log
-logs/
-report/
-reports/
-allure-results/
-allure-report/
-cucumber-reports/
-test-output/
-
-# Temporary or OS files
-.DS_Store
-Thumbs.db
-*.tmp
-*.bak
-*.swp
-
-# Environment / credentials
-.env
-*.env
-*.key
-*.pem
-*.crt
-*.cer
-*.p12
-*.keystore
-*.jks
-
-# Java specific metadata
-*.class
-hs_err_pid*
-
-# Project-specific artifacts
-*.db
-*.csv
-*.json
-*.xml
-*.xlsx
-*.pdf
-
-# Cucumber cache files
-cucumber.json
-rerun.txt
-
-# IDEA generated libraries
-.idea/libraries/
-
-# Test screenshots
-screenshots/
-screens/
