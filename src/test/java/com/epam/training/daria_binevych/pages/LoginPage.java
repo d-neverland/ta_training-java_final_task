@@ -16,10 +16,10 @@ public class LoginPage {
     private final WebDriver driver;
     private final WebDriverWait wait;
     private final Logger log = LoggerFactory.getLogger(LoginPage.class);
-    private final By usernameInput = By.xpath("//*[@id=\"user-name\"]");
-    private final By passwordInput = By.xpath("//*[@id=\"password\"]");
-    private final By loginButton = By.xpath("//*[@id=\"login-button\"]");
-    private final By errorContainer = By.xpath("//*[@id=\"login_button_container\"]/div/form/div[3]");
+    private final By usernameInput = By.id("user-name");
+    private final By passwordInput = By.id("password");
+    private final By loginButton = By.id("login-button");
+    private final By errorContainer = By.cssSelector(".error-message-container");
 
     private static final String URL = "https://www.saucedemo.com/";
 

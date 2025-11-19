@@ -11,7 +11,7 @@ import java.time.Duration;
 public class InventoryPage {
 
     private final WebDriverWait wait;
-    private final By logo = By.xpath("//*[@class='app_logo']");
+    private final By logo = By.cssSelector(".app_logo");
 
     public InventoryPage(WebDriver driver) {
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
